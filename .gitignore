@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches and build files
+*.index
+*.pkl
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# IDE & OS files
+.idea/
+.vscode/
+Visual Studio Code.lnk
+.DS_Store
+Thumbs.db
